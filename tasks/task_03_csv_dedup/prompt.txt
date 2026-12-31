@@ -1,0 +1,4 @@
+Clean `transactions.csv` and save the result to `clean_transactions.csv`:
+1. Remove rows where `amount` is empty or negative.
+2. Deduplicate rows by `tx_id`, keeping the first occurrence.
+3. Preserve the original CSV header (`tx_id,user,amount`).

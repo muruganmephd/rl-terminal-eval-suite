@@ -1,0 +1,4 @@
+The file `config.json` in the current directory has syntax errors and missing required keys.
+1. Fix the JSON syntax so it parses cleanly.
+2. Ensure `"max_retries"` is set to integer `3` and `"env"` is `"production"`.
+3. Save the fixed result back to `config.json`.

@@ -1,0 +1,2 @@
+Analyze `server.log` and extract all unique IP addresses associated with HTTP status `500`.
+Write the sorted unique IPs (one per line) into `failed_ips.txt`.
